@@ -12,15 +12,15 @@ function bls
 end
 
 function ks
-    eza --icons $argv
+    eza --icons --sort=type $argv
 end
 
 function ka
-    eza -a --icons $argv
+    eza -a --icons --sort=type $argv
 end
 
 function kz
-    eza -a -l -h --git --git-repos --no-user --total-size --icons $argv
+    eza -a -l -h --git --git-repos --no-user --total-size --icons --sort=type $argv
 end
 
 function cl
