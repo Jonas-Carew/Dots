@@ -18,7 +18,7 @@ profiles:
                 family: "FiracodeNerdFont"
         screen_transition: classic
         background:
-            opacity: 0.9
+            opacity: 0.95
         status_line:
             display: none
         colors: "default"
