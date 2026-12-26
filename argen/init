@@ -169,3 +169,6 @@ argenctl sh "swayidle before-sleep 'true'"
 # Network
 argenctl sh nm-applet
 
+# Espanso / keyboard shortcuts
+agrenctl sh "espanso start --unmanaged"
+
