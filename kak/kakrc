@@ -28,6 +28,7 @@ map global user <r> ":lsp-highlight-references<ret>" -docstring "LSP Highlight R
 map global user <d> ":lsp-diagnostics<ret>" -docstring "LSP Open Diagnostics"
 map global user <n> ":lsp-rename-prompt<ret>" -docstring "LSP Refactor with Prompt"
 map global user <b> ":buffer-switcher<ret>" -docstring "Open Buffer Switcher"
+map global user '/' "/(?i)"
 # normal maps
 map global normal <c-v> ":comment-line<ret>" -docstring "Auto Comment Line"
 
