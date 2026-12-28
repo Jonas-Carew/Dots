@@ -29,7 +29,7 @@ function cl
 end
 
 function fetch
-    ~/.config/diyfetch-omon
+    ~/Dots/scripts/diyfetch-omon
 end
 
 function desk
