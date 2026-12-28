@@ -28,10 +28,6 @@ function cl
     ks $argv
 end
 
-function condir
-    z ~/Dots
-end
-
 function fetch
     ~/.config/diyfetch-omon
 end
